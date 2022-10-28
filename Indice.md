@@ -12,7 +12,9 @@ Questi valori sono tabulati, per l'Italia, nel [decreto 412 del 1993](https://ww
 
 ### Trasmittanza ("U-value")
 
-Questo valore indica la propensione di un muro a trasmettere il calore; si misura  in $\frac{W}{m^2K}$; esempio:
+Questo valore indica la propensione di un muro a trasmettere il calore; si misura  in $\frac{W}{m^2K}$
+
+**Esempio**
 
 Una parete ha:
  - Trasmittanza = U = 2  W/m2K
