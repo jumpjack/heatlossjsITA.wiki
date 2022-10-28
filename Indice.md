@@ -6,7 +6,9 @@
 
 I "gradigiorno" sono una strana unità di misura derivante dalla moltiplicazione di una differenza di temperatura (in gradi centigradi o Kelvin) e un giorno, quindi potrebbero scriversi "°G", anche se in genere si indicano con "GG" ("DD" in inglese, per "degreedays"); tale differenza di temperatura è quella tra l'ambiente da riscaldare e l'ambiente esterno, considerando come "temperatura standard" dell'ambiente da riscaldare quella di 20°C; quindi, se all'esterno dell'ambiente ci sono 12°C, i "gradigiorno" per quel giorno saranno (20-12)*1 = 8.
 
-Sommando i gradigiorno di tutti i giorni dell'anno in cui la temperatura è inferiore ai 20°C si ottengono i "gradigiorno di riscaldamento" (heating degreedays")
+Sommando i gradigiorno di tutti i giorni dell'anno in cui la temperatura è inferiore ai 20°C si ottengono i "gradigiorno annuali di riscaldamento" ("annual heating degreedays").
+
+Questi valori sono tabulati, per l'Italia, nel [decreto 412 del 1993](https://www.gazzettaufficiale.it/eli/id/1993/10/14/093G0451/sg), e sono riportati in questi due file: [Link 1](https://github.com/jumpjack/heatlossjsITA/blob/master/degreedays-IT.js) (per programmatori), [Link 2](https://github.com/jumpjack/heatlossjsITA/blob/master/degreedays-IT.tsv) (per consultazione).
 
 ### Trasmittanza ("U-value")
 
